@@ -1,0 +1,11 @@
+{
+  "name": "squint-reader",
+  "version": "1.0.0",
+  "description": "Reveal hidden text in blur-illusion / hybrid images that vision models misread, using a low-pass (downscale) filter.",
+  "author": {
+    "name": "Oguzhan Cart"
+  },
+  "homepage": "https://github.com/oguzhan18/squint-reader-skill",
+  "license": "MIT",
+  "keywords": ["ocr", "hybrid-image", "image-processing", "computer-vision", "hidden-text"]
+}

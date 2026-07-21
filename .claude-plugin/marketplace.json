@@ -1,0 +1,19 @@
+{
+  "name": "squint-reader-skill",
+  "owner": {
+    "name": "Oğuzhan ÇART",
+    "email": "oguzhancart1@gmail.com"
+  },
+  "metadata": {
+    "description": "Tools that reveal hidden text in blur-illusion / hybrid images.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "squint-reader",
+      "source": "./plugins/squint-reader",
+      "description": "Reveal hidden text in blur-illusion / hybrid images that vision models misread, using a low-pass (downscale) filter.",
+      "keywords": ["ocr", "hybrid-image", "image-processing", "computer-vision", "hidden-text"]
+    }
+  ]
+}
