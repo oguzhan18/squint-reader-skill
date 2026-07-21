@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "squint-reader"
+version = "1.0.0"
+description = "Reveal the hidden text in blur-illusion (hybrid) images that AI vision models and human eyes read wrong."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+authors = [{ name = "Oguzhan Cart" }]
+keywords = [
+    "ocr",
+    "hybrid-image",
+    "blur",
+    "optical-illusion",
+    "hidden-text",
+    "computer-vision",
+    "image-processing",
+    "squint-to-read",
+    "low-pass-filter",
+    "captcha",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Graphics",
+    "Topic :: Scientific/Engineering :: Image Processing",
+]
+dependencies = ["Pillow>=9.0"]
+
+[project.optional-dependencies]
+ocr = ["pytesseract>=0.3.10"]
+
+[project.scripts]
+squintreader = "squintreader.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/oguzhancart/squint-reader"
+Issues = "https://github.com/oguzhancart/squint-reader/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]

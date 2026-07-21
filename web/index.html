@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>SquintReader — Reveal Hidden Text in Blur-Illusion Images</title>
+<meta name="description" content="SquintReader reveals the hidden message inside blur-illusion and hybrid images that AI vision models and human eyes read wrong. Upload an image, squint to read it, and hear it aloud." />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="glow"></div>
+
+<header class="hero">
+  <p class="eyebrow">Hybrid Image Decoder</p>
+  <h1>SquintReader</h1>
+  <p class="tagline">Reveal the hidden text inside blur-illusion &amp; hybrid images — the message your eyes and most AI models read wrong. Then hear it read aloud.</p>
+</header>
+
+<main>
+  <section class="drop" id="drop" aria-label="Upload an image">
+    <input type="file" id="file" accept="image/*" hidden />
+    <div class="drop-inner">
+      <p class="drop-title">Drop an image</p>
+      <p class="drop-sub">click to browse, or paste from your clipboard</p>
+      <button type="button" class="ghost" id="example">Try the example</button>
+    </div>
+  </section>
+
+  <p class="status" id="status">Waiting for an image</p>
+
+  <section class="stage">
+    <figure>
+      <figcaption>Original</figcaption>
+      <div class="canvas-wrap"><canvas id="srcCanvas"></canvas></div>
+    </figure>
+    <figure>
+      <figcaption>Revealed</figcaption>
+      <div class="canvas-wrap"><canvas id="outCanvas"></canvas></div>
+    </figure>
+  </section>
+
+  <section class="controls">
+    <label class="control">
+      <span>Squint strength</span>
+      <input type="range" id="strength" min="0" max="100" value="50" />
+    </label>
+    <label class="control">
+      <span>Contrast</span>
+      <input type="range" id="contrast" min="100" max="320" value="160" />
+    </label>
+    <label class="toggle">
+      <input type="checkbox" id="grayscale" checked />
+      <span>Grayscale</span>
+    </label>
+    <label class="toggle">
+      <input type="checkbox" id="invert" />
+      <span>Invert</span>
+    </label>
+  </section>
+
+  <section class="actions">
+    <button type="button" id="download" class="primary">Download revealed</button>
+    <button type="button" id="ocr" class="secondary">Read text</button>
+    <button type="button" id="speak" class="secondary">Listen</button>
+    <select id="voice" class="voice" aria-label="Voice"></select>
+  </section>
+
+  <pre class="ocr-out" id="ocrOut" aria-live="polite"></pre>
+</main>
+
+<footer>
+  <p>Move <strong>Squint strength</strong> until the hidden words snap into focus. The revealed image is a plain low-pass render any human, OCR engine, or vision model can read — and speech runs on your browser's built-in engine.</p>
+  <p class="fine">Open source · MIT · Runs fully in your browser — images never leave your device.</p>
+</footer>
+
+<script src="example.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
